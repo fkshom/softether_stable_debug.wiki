@@ -32,13 +32,12 @@ run(){
   subcommand="$1"
   shift
   if [ -z "$subcommand" ]; then
-    subcommand="restart"
+    subcommand="status"
   fi
   if type "cmd_$subcommand" > /dev/null 2>&1; then
     "cmd_$subcommand" "$@"
   else
-    #echo no subcommand
-    cmd_status
+    echo no subcommand
   fi
 }
 
@@ -78,13 +77,12 @@ run(){
   subcommand="$1"
   shift
   if [ -z "$subcommand" ]; then
-    subcommand="restart"
+    subcommand="status"
   fi
   if type "cmd_$subcommand" > /dev/null 2>&1; then
     "cmd_$subcommand" "$@"
   else
-    #echo no subcommand
-    cmd_status
+    echo no subcommand
   fi
 }
 
