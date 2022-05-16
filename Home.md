@@ -1,5 +1,6 @@
 ```sh
 #!/usr/bin/env bash
+# vpnserver.sh
 
 cmd_view(){
   sudo less /usr/vpnserver/vpn_server.config
@@ -46,6 +47,7 @@ run "$@"
 
 ```sh
 #!/usr/bin/env bash
+# vpnclient.sh
 
 cmd_view(){
   sudo less /usr/vpnclient/vpn_client.config
